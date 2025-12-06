@@ -1,0 +1,57 @@
+:root {
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.container {
+  /* background-color: aqua; */
+  color: #fff;
+  text-align: center;
+  width: 900px;
+  margin: auto;
+}
+.container h1 {
+  text-align: center;
+  font-size: 45px;
+}
+.container ul {
+  list-style: none;
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+ul li {
+  width: 45%;
+}
+.resetQuiz,
+li button {
+  padding: 17px;
+  width: 100%;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+}
+.resetQuiz{
+  width: 170px;
+}
+.results{
+}
+.results ul {
+  flex-direction: column;
+}
+.results ul li {
+  width: 100%;
+}
+.results li[data-correct="true"]{
+  color: greenyellow;
+}
+.results li[data-correct="false"]{
+  color: red;
+}
